@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+generative-ai-hub-sdk
+python-multipart
+langchain
+sap_cf_logging

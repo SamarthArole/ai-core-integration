@@ -1,0 +1,14 @@
+---
+applications:
+- name: llmproxy
+  buildpack: https://github.com/cloudfoundry/python-buildpack.git#v1.8.24
+  memory: 256M
+  disk_quota: 1G
+  env: 
+    AICORE_AUTH_URL: https://etp-data-intelligence-ro56rww1.authentication.eu10.hana.ondemand.com
+    AICORE_CLIENT_ID: sb-ef4bb871-69b5-46d0-b52a-665dcb615bf5!b437280|aicore!b540
+    AICORE_CLIENT_SECRET: 335168fa-b451-464e-a25a-73c5cca0723a$epnVZxWSoiV2ZrrCenKQeZ_Mg_C_c3PS84thabYDBdE=
+    AICORE_RESOURCE_GROUP: default
+    AICORE_BASE_URL: https://api.ai.prod.eu-central-1.aws.ml.hana.ondemand.com/v2
+    API_URL: https://api.ai.prod.eu-central-1.aws.ml.hana.ondemand.com/v2/inference/deployments/d43fa20d852acfdd
+    BP_PIP_VERSION: latest
